@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "count": 3,
-  "updated": "2026-12-05T14:21-05:00",
+  "count": 2,
+  "updated": "2026-12-06T14:21-05:00",
   "source": "https://www.battlecreekvisitors.org/events/",
   "calendar_ok": true,
   "events": [
@@ -12,14 +12,6 @@
       "place": "GVSU Battle Creek Innovation Hub, 50 W Jackson St",
       "url": "",
       "ours": true
-    },
-    {
-      "title": "Brass Band of Battle Creek Holiday Concert",
-      "date": "2026-12-05",
-      "time": "",
-      "place": "",
-      "url": "https://www.battlecreekvisitors.org/event/brass-band-of-battle-creek-holiday-concert/1397/",
-      "ours": false
     },
     {
       "title": "Cereal City Concert Band Presents: A Dazzling Christmas",
