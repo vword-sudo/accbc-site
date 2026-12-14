@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "count": 1,
-  "updated": "2026-12-12T22:00-05:00",
+  "count": 0,
+  "updated": "2026-12-13T21:31-05:00",
   "source": "https://www.battlecreekvisitors.org/events/",
-  "calendar_ok": false,
+  "calendar_ok": true,
   "events": [
     {
       "title": "Creative Entrepreneur Pitch Event",
@@ -12,14 +12,6 @@
       "place": "GVSU Battle Creek Innovation Hub, 50 W Jackson St",
       "url": "",
       "ours": true
-    },
-    {
-      "title": "The Battle Creek Symphony Presents A Christmas Carol",
-      "date": "2026-12-12",
-      "time": "",
-      "place": "",
-      "url": "https://www.battlecreekvisitors.org/event/the-battle-creek-symphony-presents-a-christmas-carol/1390/",
-      "ours": false
     }
   ]
 }
